@@ -1,6 +1,3 @@
-# spotify-popularity-prediction
-Analysis of Spotify track popularity using audio features, genre, artist information, and YouTube engagement.
-
 ### What Drives a Song's Popularity?
 
 Team Project | IEOR 4523 Data Analytics and Machine Learning, Columbia University
